@@ -25,3 +25,37 @@
 版本之间有继承关系；
 上个版本的修改会影响下个版本；
 下个版本的修改不会影响上个版本；
+
+当创建一个什么也不继承的版本时， 版本内的特性为空；
+当创建一个继承版本时，从建立版本与继承版本中特性的继承关系；
+
+Requirement
+Version
+Feature
+Scenario
+
+Requirement {
+
+   title;
+   description;
+   versionList;
+}
+
+Version {
+
+   versionName;
+   featureList;
+}
+
+Feature {
+   
+   title;
+   description;
+   scenarioList;
+}
+
+Scenario {
+    title;
+    description;
+    quality;
+}
